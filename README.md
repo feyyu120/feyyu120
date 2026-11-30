@@ -8,9 +8,9 @@ Building scalable web and mobile applications using React, React Native, and Go 
 
 ## 🚀 About Me
 
+- 🚀 Tech entrepreneur & startup builder  
 - 🌐 Building web and mobile applications
-- 🧠 Competitive programmer using Python and C++
-- 🌱 Currently learning advanced Backend architecture and performance optimization
+- 🌱 Currently learning advanced backend architecture,performance optimization and building my own startup
 
 ---
 
