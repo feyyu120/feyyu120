@@ -2,7 +2,7 @@
 
 ### Backend Engineer & Mobile Developer
 
-Building scalable web and mobile applications using React, React Native, and Go fiber and Postgres.
+Building scalable web and mobile applications using React, React Native, and Go gin and Postgres.
 
 ---
 
