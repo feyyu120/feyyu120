@@ -17,12 +17,13 @@ Building scalable web and mobile applications using React, React Native, and Go 
 ## 💻 Languages & Stats
 
 ### 🛠️ Tech Stack
+![Go](https://skillicons.dev/icons?i=go)
+![TypeScript](https://skillicons.dev/icons?i=ts)
 ![Python](https://skillicons.dev/icons?i=python)
 ![JavaScript](https://skillicons.dev/icons?i=js)
-![TypeScript](https://skillicons.dev/icons?i=ts)
 ![Java](https://skillicons.dev/icons?i=java)
 ![C++](https://skillicons.dev/icons?i=cpp)
-![Go](https://skillicons.dev/icons?i=go)
+
 
 ---
 ### Top used languages
